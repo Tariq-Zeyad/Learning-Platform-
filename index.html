@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning Platform </title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Poppins:wght@400;600&family=Dosis:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="top-header">
+        <div class="container">
+            <div class="content">
+                <div class="head-Left">
+                    <span><i class="fa-solid fa-location-dot"></i> 1600 Amphitheatre Parkway, CA 94043</span>
+                    <span><i class="fa-solid fa-envelope"></i> vctung@outlook.com</span>
+                </div>
+                <div class="head-right">
+                    <nav>
+                        <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <nav class="main-nav">
+        <div class="container">
+            <div class="nav-content">
+                <div class="logo-area">
+                    <img src="./img/header.png" alt="Logo" class="logo-img">
+                    <p>For education</p>
+                </div>
+                <i class="fa-solid fa-bars menu-toggle"></i>
+                <div class="nav-links">
+                    <a href="#">Home</a>
+                    <a href="#">About</a>
+                    <a href="#">Courses</a>
+                    <a href="#">Contact</a>
+                    <a href="#" class="btn-signup" id="signupBtn">Login</a>
+
+<div id="signupModal" style="display:none; position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); z-index:9999; justify-content:center; align-items:center;">
+    <div style="background:white; padding:30px; border-radius:15px; width:350px; position:relative;">
+        <h3 style="margin-bottom:20px; text-align:center;">إنشاء حساب جديد</h3>
+        <input type="text" id="username" placeholder="اسم المستخدم" style="width:100%; padding:10px; margin-bottom:10px; border:1px solid #ddd; border-radius:5px;">
+        <input type="email" id="email" placeholder="البريد الإلكتروني" style="width:100%; padding:10px; margin-bottom:10px; border:1px solid #ddd; border-radius:5px;">
+        <input type="password" id="password" placeholder="كلمة المرور" style="width:100%; padding:10px; margin-bottom:20px; border:1px solid #ddd; border-radius:5px;">
+        <button id="submitSignup" style="width:100%; padding:12px; background:#fdc800; border:none; border-radius:8px; font-weight:bold; cursor:pointer;">تسجيل الآن</button>
+        <button id="closeModal" style="background:none; border:none; color:red; cursor:pointer; width:100%; margin-top:10px;">إلغاء</button>
+    </div>
+</div>
+                    <i class="fa-solid fa-magnifying-glass search-btn"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="section-title">
+                <span class="sub-title">Course category</span>
+                <h2 class="main-title">Web Development</h2>
+            </div>
+
+            <div class="courses-grid" id="coursesContainer">
+    </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <img src="./img/Group 8.png" alt="Footer Logo" class="footer-logo">
+                    <p>1500 Treat Ave, Suite 200 San Francisco, CA 94110</p>
+                    <p>vctung@outlook.com | 1-800-800-2299</p>
+                </div>
+                <div class="footer-links">
+                    <div class="link-group">
+                        <ul><h4>Informations</h4></ul>
+                        <li><a href="#">Learner</a></li>
+                           <li><a href="#">Partners</a></li>
+                        <li><a href="#">Developers</a></li>
+                    </div>
+                    <div class="link-group">
+                      <ul> <h4>Informations</h4></ul> 
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Pricing</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>Copyright © 2021 Tung Chi Vo. All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+<script src="./script.js"></script>
+</body>
+</html>
